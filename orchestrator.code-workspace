@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "name": "repository",
+      "path": "."
+    },
+    {
+      "name": "orchestrator (coordination)",
+      "path": "orchestrator"
+    }
+  ],
+  "settings": {}
+}
